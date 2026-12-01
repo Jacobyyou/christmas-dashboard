@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01 09:11",
+ "generated_at": "2026-12-01 09:24",
  "meta": {
   "category": "圣诞树",
-  "inventory_date": "2026-11-25",
+  "inventory_date": "2026-11-30",
   "final_date": "2026-12-10",
   "platforms": [
    "AM",
@@ -61,17 +61,17 @@
   "needed_per_day": 652.2
  },
  "summary": {
-  "total_inventory": 51505,
+  "total_inventory": 51819,
   "total_predicted": 48854,
   "sep_sales": 158,
   "oct_sales": 42984,
   "uk_sales": 17797,
   "eu_sales": 25187,
-  "current_inventory": 9034,
+  "current_inventory": 8844,
   "completion": 88.0,
   "sku_count": 45,
   "unique_sku": 32,
-  "remaining_total": 9034
+  "remaining_total": 8844
  },
  "predicted_by_platform": {
   "AM": 36032,
@@ -117693,7 +117693,7 @@
    "branches": 1000,
    "lights": "250",
    "img": "ID_2BB2B34134C94F05AC53FE60E44604DE",
-   "init": 4505,
+   "init": 4613,
    "predicted": {
     "AM": 4241,
     "TikTok": 100,
@@ -117727,7 +117727,7 @@
    "branches": 880,
    "lights": "无",
    "img": "ID_44AE395985244262913CC4A19D0E71A4",
-   "init": 3463,
+   "init": 3454,
    "predicted": {
     "AM": 3266,
     "TikTok": 0,
@@ -117751,7 +117751,7 @@
     "WayFair": 10
    },
    "total_sales": 2909,
-   "remaining": 554
+   "remaining": 545
   },
   {
    "sku": "FTSDCT-3007-E",
@@ -117761,7 +117761,7 @@
    "branches": 880,
    "lights": "无",
    "img": "ID_B6E6C46A04A847BEB5C6AF645995275D",
-   "init": 2431,
+   "init": 2615,
    "predicted": {
     "AM": 1531,
     "TikTok": 0,
@@ -117795,7 +117795,7 @@
    "branches": 1000,
    "lights": "250",
    "img": "ID_6F46E222082B4412B7CC16C5BF7CFE39",
-   "init": 2111,
+   "init": 2200,
    "predicted": {
     "AM": 1770,
     "TikTok": 300,
@@ -117819,7 +117819,7 @@
     "WayFair": 0
    },
    "total_sales": 2109,
-   "remaining": 2
+   "remaining": 91
   },
   {
    "sku": "HOSDTR-2018-E",
@@ -117829,7 +117829,7 @@
    "branches": 1346,
    "lights": "无",
    "img": "ID_44AE395985244262913CC4A19D0E71A4",
-   "init": 2051,
+   "init": 2055,
    "predicted": {
     "AM": 1826,
     "TikTok": 0,
@@ -117863,7 +117863,7 @@
    "branches": 700,
    "lights": "200",
    "img": "ID_5FF8AFD0421D49BE957A8487A32C7476",
-   "init": 1974,
+   "init": 1961,
    "predicted": {
     "AM": 1928,
     "TikTok": 0,
@@ -117887,7 +117887,7 @@
     "WayFair": 0
    },
    "total_sales": 1542,
-   "remaining": 432
+   "remaining": 419
   },
   {
    "sku": "FTSDHD-8005-DS",
@@ -117897,7 +117897,7 @@
    "branches": 0,
    "lights": "—",
    "img": "ID_E6C71F4DB1944493BB32757D7AF4D7C6",
-   "init": 1284,
+   "init": 1346,
    "predicted": {
     "AM": 1307,
     "TikTok": 0,
@@ -117921,7 +117921,7 @@
     "WayFair": 0
    },
    "total_sales": 1341,
-   "remaining": 0
+   "remaining": 5
   },
   {
    "sku": "FTSDHD-8004-DS",
@@ -117931,7 +117931,7 @@
    "branches": 0,
    "lights": "—",
    "img": "ID_96C19ED73404428991987D07E29E873F",
-   "init": 1275,
+   "init": 1290,
    "predicted": {
     "AM": 1232,
     "TikTok": 0,
@@ -117965,7 +117965,7 @@
    "branches": 0,
    "lights": "—",
    "img": "ID_FFBE65E0487544969F15D27DD3935414",
-   "init": 1226,
+   "init": 1221,
    "predicted": {
     "AM": 1215,
     "TikTok": 0,
@@ -117989,7 +117989,7 @@
     "WayFair": 0
    },
    "total_sales": 1196,
-   "remaining": 30
+   "remaining": 25
   },
   {
    "sku": "FTSDCT-3008-E",
@@ -117999,7 +117999,7 @@
    "branches": 1346,
    "lights": "无",
    "img": "ID_B6E6C46A04A847BEB5C6AF645995275D",
-   "init": 1137,
+   "init": 1152,
    "predicted": {
     "AM": 752,
     "TikTok": 0,
@@ -118033,7 +118033,7 @@
    "branches": 1450,
    "lights": "550",
    "img": "ID_2BB2B34134C94F05AC53FE60E44604DE",
-   "init": 995,
+   "init": 1001,
    "predicted": {
     "AM": 872,
     "TikTok": 50,
@@ -118057,7 +118057,7 @@
     "WayFair": 0
    },
    "total_sales": 821,
-   "remaining": 174
+   "remaining": 180
   },
   {
    "sku": "HOSDTR-2020-E",
@@ -118067,7 +118067,7 @@
    "branches": 818,
    "lights": "无",
    "img": "ID_EE286DC6428A4F329C6EF6506E7C829B",
-   "init": 1133,
+   "init": 1136,
    "predicted": {
     "AM": 1106,
     "TikTok": 0,
@@ -118091,7 +118091,7 @@
     "WayFair": 0
    },
    "total_sales": 754,
-   "remaining": 379
+   "remaining": 382
   },
   {
    "sku": "HOSDTR-4001-DS",
@@ -118101,7 +118101,7 @@
    "branches": 818,
    "lights": "250",
    "img": "ID_17713DACBF264150B91679C740F9F287",
-   "init": 1226,
+   "init": 1232,
    "predicted": {
     "AM": 1129,
     "TikTok": 0,
@@ -118125,7 +118125,7 @@
     "WayFair": 0
    },
    "total_sales": 668,
-   "remaining": 558
+   "remaining": 564
   },
   {
    "sku": "HOSDTR-3010-DS",
@@ -118135,7 +118135,7 @@
    "branches": 1346,
    "lights": "550",
    "img": "ID_6F46E222082B4412B7CC16C5BF7CFE39",
-   "init": 522,
+   "init": 523,
    "predicted": {
     "AM": 360,
     "TikTok": 100,
@@ -118169,7 +118169,7 @@
    "branches": 800,
    "lights": "无",
    "img": "ID_347B58062D45430989DC529C8ECC7219",
-   "init": 886,
+   "init": 895,
    "predicted": {
     "AM": 720,
     "TikTok": 0,
@@ -118193,7 +118193,7 @@
     "WayFair": 10
    },
    "total_sales": 475,
-   "remaining": 411
+   "remaining": 420
   },
   {
    "sku": "HOSDTR-0013-E",
@@ -118203,7 +118203,7 @@
    "branches": 900,
    "lights": "无",
    "img": "ID_08B3951ACF474DE9A821A3FD82A1607F",
-   "init": 316,
+   "init": 334,
    "predicted": {
     "AM": 205,
     "TikTok": 0,
@@ -118339,7 +118339,7 @@
    "branches": 880,
    "lights": "无",
    "img": "ID_FF8F8AD750AE442AB65A271405CA5329",
-   "init": 274,
+   "init": 272,
    "predicted": {
     "AM": 274,
     "TikTok": 0,
@@ -118363,7 +118363,7 @@
     "WayFair": 0
    },
    "total_sales": 107,
-   "remaining": 167
+   "remaining": 165
   },
   {
    "sku": "HOSDTR-0011-E",
@@ -118373,7 +118373,7 @@
    "branches": 450,
    "lights": "无",
    "img": "ID_08B3951ACF474DE9A821A3FD82A1607F",
-   "init": 202,
+   "init": 192,
    "predicted": {
     "AM": 181,
     "TikTok": 0,
@@ -118397,7 +118397,7 @@
     "WayFair": 0
    },
    "total_sales": 100,
-   "remaining": 102
+   "remaining": 92
   },
   {
    "sku": "HOSDTR-1016-E",
@@ -118407,7 +118407,7 @@
    "branches": 1450,
    "lights": "无",
    "img": "ID_750CE023977245DBA9AF3494F1E5DD2F",
-   "init": 136,
+   "init": 137,
    "predicted": {
     "AM": 135,
     "TikTok": 0,
@@ -118431,7 +118431,7 @@
     "WayFair": 0
    },
    "total_sales": 42,
-   "remaining": 94
+   "remaining": 95
   },
   {
    "sku": "HOSDTR-1015-E",
@@ -118441,7 +118441,7 @@
    "branches": 1000,
    "lights": "无",
    "img": "ID_750CE023977245DBA9AF3494F1E5DD2F",
-   "init": 227,
+   "init": 225,
    "predicted": {
     "AM": 225,
     "TikTok": 0,
@@ -118465,7 +118465,7 @@
     "WayFair": 0
    },
    "total_sales": 41,
-   "remaining": 186
+   "remaining": 184
   },
   {
    "sku": "HOSDTR-1011-UK",
@@ -118475,7 +118475,7 @@
    "branches": 1000,
    "lights": "250",
    "img": "ID_39BF2FC22469432990C09187093E0F71",
-   "init": 3843,
+   "init": 3879,
    "predicted": {
     "AM": 1861,
     "TikTok": 1500,
@@ -118509,7 +118509,7 @@
    "branches": 1000,
    "lights": "250",
    "img": "ID_57D2931D095944F1AE09A59777023F83",
-   "init": 5535,
+   "init": 5557,
    "predicted": {
     "AM": 1439,
     "TikTok": 3500,
@@ -118533,7 +118533,7 @@
     "WayFair": 271
    },
    "total_sales": 3740,
-   "remaining": 1795
+   "remaining": 1817
   },
   {
    "sku": "HOSDTR-1009-UK",
@@ -118543,7 +118543,7 @@
    "branches": 1450,
    "lights": "550",
    "img": "ID_39BF2FC22469432990C09187093E0F71",
-   "init": 1729,
+   "init": 1735,
    "predicted": {
     "AM": 1037,
     "TikTok": 400,
@@ -118567,7 +118567,7 @@
     "WayFair": 66
    },
    "total_sales": 1162,
-   "remaining": 567
+   "remaining": 573
   },
   {
    "sku": "HOSDTR-2017-E",
@@ -118577,7 +118577,7 @@
    "branches": 880,
    "lights": "无",
    "img": "ID_240327F02F90419FA1D6CE712CF0CB0F",
-   "init": 1238,
+   "init": 1157,
    "predicted": {
     "AM": 772,
     "TikTok": 0,
@@ -118601,7 +118601,7 @@
     "WayFair": 100
    },
    "total_sales": 1157,
-   "remaining": 81
+   "remaining": 0
   },
   {
    "sku": "HOSDTR-3011-UK",
@@ -118611,7 +118611,7 @@
    "branches": 1346,
    "lights": "550",
    "img": "ID_57D2931D095944F1AE09A59777023F83",
-   "init": 1229,
+   "init": 1218,
    "predicted": {
     "AM": 346,
     "TikTok": 480,
@@ -118635,7 +118635,7 @@
     "WayFair": 55
    },
    "total_sales": 1098,
-   "remaining": 131
+   "remaining": 120
   },
   {
    "sku": "FTSDHD-8002-UK",
@@ -118645,7 +118645,7 @@
    "branches": 0,
    "lights": "—",
    "img": "ID_E6C71F4DB1944493BB32757D7AF4D7C6",
-   "init": 803,
+   "init": 853,
    "predicted": {
     "AM": 772,
     "TikTok": 0,
@@ -118679,7 +118679,7 @@
    "branches": 880,
    "lights": "无",
    "img": "ID_DAE6ABDB70224051BD68732A595F4FD1",
-   "init": 1157,
+   "init": 1125,
    "predicted": {
     "AM": 407,
     "TikTok": 0,
@@ -118703,7 +118703,7 @@
     "WayFair": 304
    },
    "total_sales": 828,
-   "remaining": 329
+   "remaining": 297
   },
   {
    "sku": "HOSDTR-2007-UK",
@@ -118713,7 +118713,7 @@
    "branches": 700,
    "lights": "200",
    "img": "ID_2E2C4B99D2D84FC7B1D4AE67E86426EB",
-   "init": 1617,
+   "init": 1538,
    "predicted": {
     "AM": 832,
     "TikTok": 0,
@@ -118737,7 +118737,7 @@
     "WayFair": 229
    },
    "total_sales": 750,
-   "remaining": 867
+   "remaining": 788
   },
   {
    "sku": "HOSDTR-2018-E",
@@ -118747,7 +118747,7 @@
    "branches": 1346,
    "lights": "无",
    "img": "ID_240327F02F90419FA1D6CE712CF0CB0F",
-   "init": 1064,
+   "init": 1048,
    "predicted": {
     "AM": 812,
     "TikTok": 0,
@@ -118771,7 +118771,7 @@
     "WayFair": 145
    },
    "total_sales": 638,
-   "remaining": 426
+   "remaining": 410
   },
   {
    "sku": "FTSDHD-8003-UK",
@@ -118815,7 +118815,7 @@
    "branches": 818,
    "lights": "250",
    "img": "ID_9F3F193F45E949619B5D90CF3BDE896E",
-   "init": 859,
+   "init": 836,
    "predicted": {
     "AM": 568,
     "TikTok": 0,
@@ -118839,7 +118839,7 @@
     "WayFair": 142
    },
    "total_sales": 524,
-   "remaining": 335
+   "remaining": 312
   },
   {
    "sku": "FTSDHD-8001-UK",
@@ -118849,7 +118849,7 @@
    "branches": 0,
    "lights": "—",
    "img": "ID_96C19ED73404428991987D07E29E873F",
-   "init": 499,
+   "init": 515,
    "predicted": {
     "AM": 480,
     "TikTok": 0,
@@ -118883,7 +118883,7 @@
    "branches": 800,
    "lights": "无",
    "img": "ID_A00A0529E5E1460EA7DF96FDD9438B5B",
-   "init": 719,
+   "init": 666,
    "predicted": {
     "AM": 452,
     "TikTok": 0,
@@ -118907,7 +118907,7 @@
     "WayFair": 81
    },
    "total_sales": 380,
-   "remaining": 339
+   "remaining": 286
   },
   {
    "sku": "PSPFCF-0091-E",
@@ -118951,7 +118951,7 @@
    "branches": 450,
    "lights": "无",
    "img": "ID_27F61E08E4A8428D93441543EDF46420",
-   "init": 424,
+   "init": 432,
    "predicted": {
     "AM": 387,
     "TikTok": 0,
@@ -118975,7 +118975,7 @@
     "WayFair": 5
    },
    "total_sales": 339,
-   "remaining": 85
+   "remaining": 93
   },
   {
    "sku": "HOSDTR-2019-E",
@@ -118985,7 +118985,7 @@
    "branches": 2028,
    "lights": "无",
    "img": "ID_240327F02F90419FA1D6CE712CF0CB0F",
-   "init": 404,
+   "init": 398,
    "predicted": {
     "AM": 344,
     "TikTok": 0,
@@ -119009,7 +119009,7 @@
     "WayFair": 29
    },
    "total_sales": 310,
-   "remaining": 94
+   "remaining": 88
   },
   {
    "sku": "PSPFCF-0092-E",
@@ -119053,7 +119053,7 @@
    "branches": 900,
    "lights": "无",
    "img": "ID_27F61E08E4A8428D93441543EDF46420",
-   "init": 301,
+   "init": 302,
    "predicted": {
     "AM": 188,
     "TikTok": 0,
@@ -119077,7 +119077,7 @@
     "WayFair": 19
    },
    "total_sales": 206,
-   "remaining": 95
+   "remaining": 96
   },
   {
    "sku": "FTSDCT-3008-E",
@@ -119087,7 +119087,7 @@
    "branches": 1346,
    "lights": "无",
    "img": "ID_DAE6ABDB70224051BD68732A595F4FD1",
-   "init": 325,
+   "init": 318,
    "predicted": {
     "AM": 213,
     "TikTok": 0,
@@ -119111,7 +119111,7 @@
     "WayFair": 34
    },
    "total_sales": 173,
-   "remaining": 152
+   "remaining": 145
   },
   {
    "sku": "HOSDTR-2020-E",
@@ -119155,7 +119155,7 @@
    "branches": 1450,
    "lights": "无",
    "img": "ID_750CE023977245DBA9AF3494F1E5DD2F",
-   "init": 64,
+   "init": 66,
    "predicted": {
     "AM": 65,
     "TikTok": 0,
@@ -119179,7 +119179,7 @@
     "WayFair": 0
    },
    "total_sales": 28,
-   "remaining": 36
+   "remaining": 38
   },
   {
    "sku": "HOSDTR-1015-E",
@@ -119189,7 +119189,7 @@
    "branches": 1000,
    "lights": "无",
    "img": "ID_750CE023977245DBA9AF3494F1E5DD2F",
-   "init": 178,
+   "init": 179,
    "predicted": {
     "AM": 180,
     "TikTok": 0,
@@ -119213,22 +119213,25 @@
     "WayFair": 0
    },
    "total_sales": 11,
-   "remaining": 167
+   "remaining": 168
   }
  ],
  "legacy": {
   "enabled": true,
-  "sku_count": 33,
-  "unique_sku": 30,
-  "init_total": 5290,
+  "sku_count": 36,
+  "unique_sku": 32,
+  "init_total": 5753,
   "sales_total": 5301,
-  "remaining": 1,
+  "remaining": 453,
   "uk_sales": 1317,
   "eu_sales": 3983,
   "sep_sales": 661,
   "oct_sales": 5301,
   "unregistered": [
    "FTSDCT-1029-UK",
+   "PSPFCF-0092-E",
+   "PSPFCF-0091-E",
+   "PSPFCF-0091-E",
    "FTSDCT-3004-DS",
    "FTSDCT-2020-E"
   ],
@@ -179536,10 +179539,10 @@
    {
     "sku": "FTSDHD-1005-E",
     "region": "UK",
-    "init": 548,
-    "stock": 1,
+    "init": 547,
+    "stock": 0,
     "sales": 547,
-    "remaining": 1,
+    "remaining": 0,
     "by_platform": {
      "AM": 528,
      "WayFair": 12,
@@ -179584,7 +179587,7 @@
    {
     "sku": "FTSDCT-4053-DS",
     "region": "EU",
-    "init": 322,
+    "init": 324,
     "stock": 0,
     "sales": 324,
     "remaining": 0,
@@ -179602,8 +179605,8 @@
    {
     "sku": "FTSDCT-0001-E",
     "region": "EU",
-    "init": 284,
-    "stock": 14,
+    "init": 290,
+    "stock": 0,
     "sales": 290,
     "remaining": 0,
     "by_platform": {
@@ -179670,7 +179673,7 @@
    {
     "sku": "FTSDCT-4034-DS",
     "region": "EU",
-    "init": 144,
+    "init": 145,
     "stock": 0,
     "sales": 145,
     "remaining": 0,
@@ -179751,7 +179754,7 @@
    {
     "sku": "FTSDCT-4036-DS",
     "region": "EU",
-    "init": 75,
+    "init": 76,
     "stock": 0,
     "sales": 76,
     "remaining": 0,
@@ -179783,22 +179786,6 @@
     "registered": true
    },
    {
-    "sku": "FTSDCT-4047-DS",
-    "region": "EU",
-    "init": 66,
-    "stock": 0,
-    "sales": 66,
-    "remaining": 0,
-    "by_platform": {
-     "AM": 57,
-     "SHEIN": 5,
-     "Cdiscount": 2,
-     "Allegro": 1,
-     "LeroyMerlin": 1
-    },
-    "registered": true
-   },
-   {
     "sku": "FTSDCT-2008-DS",
     "region": "EU",
     "init": 66,
@@ -179811,6 +179798,22 @@
      "AM": 28,
      "Allegro": 1,
      "LeroyMerlin": 2
+    },
+    "registered": true
+   },
+   {
+    "sku": "FTSDCT-4047-DS",
+    "region": "EU",
+    "init": 66,
+    "stock": 0,
+    "sales": 66,
+    "remaining": 0,
+    "by_platform": {
+     "AM": 57,
+     "SHEIN": 5,
+     "Cdiscount": 2,
+     "Allegro": 1,
+     "LeroyMerlin": 1
     },
     "registered": true
    },
@@ -179849,7 +179852,7 @@
     "sku": "FTSDCT-1029-DS",
     "region": "EU",
     "init": 58,
-    "stock": 1,
+    "stock": 0,
     "sales": 58,
     "remaining": 0,
     "by_platform": {
@@ -179971,7 +179974,7 @@
    {
     "sku": "FTSDHD-1004-E",
     "region": "EU",
-    "init": 1,
+    "init": 2,
     "stock": 0,
     "sales": 2,
     "remaining": 0,
@@ -179988,6 +179991,36 @@
     "stock": 0,
     "sales": 1,
     "remaining": 0,
+    "by_platform": {},
+    "registered": false
+   },
+   {
+    "sku": "PSPFCF-0092-E",
+    "region": "EU",
+    "init": 303,
+    "stock": 303,
+    "sales": 0,
+    "remaining": 303,
+    "by_platform": {},
+    "registered": false
+   },
+   {
+    "sku": "PSPFCF-0091-E",
+    "region": "UK",
+    "init": 54,
+    "stock": 54,
+    "sales": 0,
+    "remaining": 54,
+    "by_platform": {},
+    "registered": false
+   },
+   {
+    "sku": "PSPFCF-0091-E",
+    "region": "EU",
+    "init": 96,
+    "stock": 96,
+    "sales": 0,
+    "remaining": 96,
     "by_platform": {},
     "registered": false
    },
