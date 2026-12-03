@@ -186542,24 +186542,30 @@ function buildSummary(){
     const arr = site ? DATA.daily[site.toLowerCase()] : DATA.daily.total;
     const last3 = arr.slice(-3);
     const avg3 = last3.reduce((a,b)=>a+(b||0),0)/3;
-    const needed = dl>0 ? (pred-sales)/dl : null;   // 需要的日均 = (预测 − 已售) ÷ 剩余天数
-    return {init, cur, avg3, needed};
+    // 需要的日均（主口径）= 期末库存 ÷ 剩余天数：把现有库存清完每天需卖多少
+    const needed = dl>0 ? cur/dl : null;
+    // 达标日均（参考）= (预测 − 已售) ÷ 剩余天数：完成销售目标每天需卖多少
+    const neededTarget = dl>0 ? (pred-sales)/dl : null;
+    return {init, cur, avg3, needed, neededTarget};
   }
   const T = reg(null), U = reg("UK"), E = reg("EU");
 
   function block(title, r, tag){
-    const behind = (r.needed!=null && r.needed > r.avg3);     // 需要的日均 > 当前节奏 → 落后，需提速
+    // 主口径：清库存日均 vs 近3天日均 → 判断当前节奏能否如期清完
+    const behind = (r.needed!=null && r.needed > r.avg3);
     const needCls = behind ? "warn" : "good";
     const needTxt = r.needed==null ? "—" : r.needed.toFixed(1);
+    const targetTxt = r.neededTarget==null ? "—" : r.neededTarget.toFixed(1);
     return `<div class="region" style="margin-top:16px">
       <div class="region-h">${tag||""}${title}</div>
       <div class="kpis">
         <div class="kpi"><div class="k">期初库存</div><div class="v">${fmt(r.init)}</div></div>
         <div class="kpi"><div class="k">期末库存</div><div class="v">${fmt(r.cur)}</div></div>
         <div class="kpi"><div class="k">近3天日均销量</div><div class="v">${r.avg3.toFixed(1)}</div></div>
-        <div class="kpi ${needCls}"><div class="k">需要的日均</div><div class="v">${needTxt}</div>
-          <div class="d">${behind?"低于当前节奏，需提速":"高于当前节奏，进度超前"} · 剩 ${dl} 天</div></div>
+        <div class="kpi ${needCls}"><div class="k">需要的日均（清库存）</div><div class="v">${needTxt}</div>
+          <div class="d">${behind?"库存偏多，需提速清货":"节奏可如期清完"} · 剩 ${dl} 天</div></div>
       </div>
+      <div class="hint" style="margin:8px 0 0">完成销售目标所需日均 <b>${targetTxt}</b> 件（预测 − 已售 ÷ 剩余天数）</div>
     </div>`;
   }
   const ukTag = `<span class="tag uk">UK</span> `;
