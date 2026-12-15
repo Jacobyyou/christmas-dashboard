@@ -224798,7 +224798,7 @@ function buildSummary(){
         <div class="kpi"><div class="k">期末库存</div><div class="v">${fmt(r.cur)}</div></div>
         <div class="kpi"><div class="k">近3天日均销量</div><div class="v">${r.avg3.toFixed(1)}</div></div>
         <div class="kpi ${needCls}"><div class="k">需要的日均（清库存）</div><div class="v">${needTxt}</div>
-          <div class="d">${behind?"库存偏多，需提速清货":"节奏可如期清完"} · 剩 ${dl} 天</div></div>
+          <div class="d">${dl<=0?"售卖期已结束":(behind?"库存偏多，需提速清货":"节奏可如期清完")} · 剩 ${dl} 天</div></div>
       </div>
       <div class="hint" style="margin:8px 0 0">完成销售目标所需日均 <b>${targetTxt}</b> 件（预测 − 已售 ÷ 剩余天数）</div>
     </div>`;
